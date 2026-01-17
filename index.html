@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Mixer - Educational Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="game-container">
+    <div class="game-header">
+      <h1>🎨 Color Mixer 🎨</h1>
+      <p>Learn about colors by mixing them together!</p>
+    </div>
+
+    <div class="instructions">
+      <h3>How to Play:</h3>
+      <p>
+        Mix two primary colors (Red, Blue, Yellow) to create secondary colors
+        (Purple, Orange, Green). Click the correct color result!
+      </p>
+    </div>
+
+    <div class="controls">
+      <button class="btn start-btn" onclick="startGame()">START</button>
+      <button class="btn reset-btn" onclick="resetGame()">RESET</button>
+    </div>
+
+    <div class="score-board">
+      <div class="score-label">Score</div>
+      <div class="score-value" id="score">0</div>
+    </div>
+
+    <div class="question-area">
+      <div class="question" id="question">
+        Click START to begin mixing colors!
+      </div>
+    </div>
+
+    <div class="color-mixer">
+      <div>
+        <div class="color-circle" id="color1"></div>
+        <div class="color-label" id="label1"></div>
+      </div>
+      <div class="plus-sign">+</div>
+      <div>
+        <div class="color-circle" id="color2"></div>
+        <div class="color-label" id="label2"></div>
+      </div>
+      <div class="equals-sign">=</div>
+      <div>
+        <div class="color-circle" id="colorResult"></div>
+        <div class="color-label">?</div>
+      </div>
+    </div>
+
+    <div class="answer-options" id="answerOptions"></div>
+    <div class="feedback" id="feedback"></div>
+
+    <div class="color-info">
+      <h4>🌈 Color Theory Fun Fact:</h4>
+      <p id="colorFact">
+        Primary colors are Red, Blue, and Yellow. When you mix two primary
+        colors, you get a secondary color!
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+   
