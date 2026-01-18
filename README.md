@@ -26,4 +26,10 @@ After enabling GitHub Pages, your project will be available online.
 ## 👨‍💻 Author
 Shreyash Bokade
 
+<img width="924" height="631" alt="image" src="https://github.com/user-attachments/assets/bbfff04d-d7ec-467b-b4d0-994095838940" />
+<img width="921" height="564" alt="image" src="https://github.com/user-attachments/assets/9bac4f45-af3e-467c-b030-de4104aaaef5" />
+
+
+
+
 
